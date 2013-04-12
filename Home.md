@@ -1,1 +1,6 @@
-Welcome to the sc-web wiki!
+Проект состоит из следующих приложений:
+* [accounts](proj_accounts) - управление аккаунтами пользователей
+* [api](proj_api) - api для доступа к БЗ
+* [nav](proj_nav) - базовая навигация по сайту
+* [pacman](proj_pacman) - управление расширениями
+* [repo](proj_repo) - редактирование исходников БЗ
