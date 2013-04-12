@@ -73,4 +73,12 @@
    </pre>
   </td>
  </tr>
+ <tr>
+  <td><b>repo/api/create</b></td>
+  <td>POST</td>
+  <td>Создание нового файла/директории</td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
 </table>
