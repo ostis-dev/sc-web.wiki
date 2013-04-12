@@ -12,7 +12,7 @@
  </tr>
 
  <tr>
-  <td>repo/api/files</td>
+  <td><b>repo/api/files<b></td>
   <td>Получение списка файлов в указанной директории репозитория</td>
   <td>
     <b>path</b> - путь относительно корня репозитория файлы и директории из которого необходимо получить
@@ -22,9 +22,31 @@
    <br/> <b>path</b> - строка, которая содержит путь к файлу относительно корневой директории репозитория
    <br/> <b>name</b> - строка, которая содержит лишь имя файла/директории (без относительного пути)
    <br/> <b>is_dir</b> - флаг директории. Если описываемый объект это директория, то этот флаг равен true, иначе он имеет значение false
-   <br/> <b>date</b> - дата последнего комита
+   <br/> <b>date</b> - дата последнего комита. В [юникс формате](http://en.wikipedia.org/wiki/Unix_time)
    <br/> <b>author</b> - имя автора, который сделал последний комит
    <br/> <b>summary</b> - коментарий к последнему комиту
+   <br/> Пример json ответа:
+   <pre>
+   [
+     {
+      path: "/set/structure",
+      name: "structure",
+      is_dir: true,
+      date: 1343597347,
+      author: "user1",
+      sumamry: "Add structures"
+     },
+
+     {
+      path: "/set/nrel_inclusion.scs",
+      name: "nrel_inclusion.scs",
+      is_dir: false,
+      date: 1343597365,
+      author: "user2",
+      summary: "initial commit"
+     }
+   ]
+   </pre>
   </td>
  </tr>
 </table>
