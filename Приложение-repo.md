@@ -29,25 +29,25 @@
    <br/> <b>summary</b> - коментарий к последнему комиту
    <br/> Пример json ответа:
    <pre>
-   [
-     {
-      path: "/set/structure",
-      name: "structure",
-      is_dir: true,
-      date: 1343597347,
-      author: "user1",
-      sumamry: "Add structures"
-     },
+[
+ {
+  path: "/set/structure",
+  name: "structure",
+  is_dir: true,
+  date: 1343597347,
+  author: "user1",
+  sumamry: "Add structures"
+ },
 
-     {
-      path: "/set/nrel_inclusion.scs",
-      name: "nrel_inclusion.scs",
-      is_dir: false,
-      date: 1343597365,
-      author: "user2",
-      summary: "initial commit"
-     }
-   ]
+ {
+  path: "/set/nrel_inclusion.scs",
+  name: "nrel_inclusion.scs",
+  is_dir: false,
+  date: 1343597365,
+  author: "user2",
+  summary: "initial commit"
+ }
+]
    </pre>
   </td>
  </tr>
@@ -65,11 +65,11 @@
    <br/><b>summary</b> - строка, которая содержит описание комита
    <br/>Пример json ответа:
    <pre>
-    {
-     author: "user2",
-     date: 1343597365,
-     summary: "initial commit"
-    }
+{
+ author: "user2",
+ date: 1343597365,
+ summary: "initial commit"
+}
    </pre>
   </td>
  </tr>
@@ -86,9 +86,9 @@
    <br/><b>success</b> - успешность выолпнения команды. Равно true, если команда выполнена успешно. Иначе возвращает равно false
    <br/>Пример json ответа:
     <pre>
-     {
-      success: false
-     }
+{
+ success: false
+}
     </pre>
   </td>
  </tr>
