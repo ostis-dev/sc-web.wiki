@@ -168,6 +168,23 @@
 }
       </pre>
      </li>
+     <li>Файл заблокирован кем-то другим, тогда json ответа выглядит следующим образом:
+      <pre>
+{
+ lockLive: false,
+ lockAuthor: "another",
+ lockTime: 1276182736
+}
+      </pre>
+     </li>
+     <li>Файл никем не заблокирован, тогда json ответа следующий:
+      <pre>
+{
+ lockLive: false
+}
+      </pre>
+     </li>
+     
     </ol>
   </td>
  </tr>
