@@ -112,4 +112,12 @@
   </td>
  </tr>
 
+ <tr>
+  <td><b>api/outputLangs</b></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+
 </table>
