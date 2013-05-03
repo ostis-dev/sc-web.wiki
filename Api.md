@@ -96,7 +96,7 @@
   </td>
  </tr>
 
- <tr style="backgound-color: #8899aa;">
+ <tr style="backgound-color: #f00;">
   <td><b>api/idtfLangs</b></td>
   <td>GET</td>
   <td>Параметров нет</td>
