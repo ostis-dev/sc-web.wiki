@@ -134,8 +134,8 @@
    Пример параметров запроса:
 <pre>
 0_=project_ostis&
-1_=hypermedia_format_scn_json&
-2_=ui_menu_view_full_semantic_neighborhood
+1_=hypermedia_format&
+2_=ui_user
 </pre>
   </td>
   <td>Возвращает json в котором содержится один объект. Этот объект в качестве имен атрибутов содержит системные идентификаторы, которые запрашивались, а в качестве значение атрибутов указаны соотвествующие sc-адреса. Если же запрашиваемого идентификатора нет в атрибутах, то его адрес не удалось установить.
@@ -143,8 +143,8 @@
 <pre>
 {
  "project_ostis": "0_1629", 
- "hypermedia_format_scn_json": "0_144", 
- "ui_menu_view_full_semantic_neighborhood": "0_721"
+ "hypermedia_format": "0_144", 
+ "ui_user": "0_721"
 }
 </pre>
   </td>
