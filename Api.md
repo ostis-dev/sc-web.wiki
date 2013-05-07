@@ -124,4 +124,12 @@
   </td>
  </tr>
 
+ <tr>
+  <td><b>api/scAddrs</b></td>
+  <td>GET</td>
+  <td></td>
+  <td></td>
+  <td></td>
+ </tr>
+
 </table>
