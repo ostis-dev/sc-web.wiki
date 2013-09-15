@@ -68,6 +68,7 @@
     <ul>
      <li><b>sc_addr</b> - sc-адрес узла обозначающего пользователя</li>
      <li><b>is_authenticated</b> - флаг указывающий на то, что пользователь авторизировался</li>
+     <li><b>current_lang_mode</b> - текущий режим диалога с использованием заданного языка</li>
     </ul>
    </li>
   </ul>
@@ -128,7 +129,8 @@
  user
  {
   sc_addr: "1_645",
-  is_authenticated: false
+  is_authenticated: false,
+  current_lang_mode: "0_143"
  }
 }
 </pre>
