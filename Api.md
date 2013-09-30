@@ -68,7 +68,7 @@
      <li><b>sc_addr</b> - sc-адрес узла обозначающего пользователя</li>
      <li><b>is_authenticated</b> - флаг указывающий на то, что пользователь авторизировался</li>
      <li><b>current_lang</b> - используемый пользователем язык (естественный язык)</li>
-     <li><b>current_ext_lang</b> - исопльзуемый внешний язык (SCg-код, SCn-код и т. д.)</li>
+     <li><b>default_ext_lang</b> - исопльзуемый по умолчанию внешний язык (SCg-код, SCn-код и т. д.)</li>
     </ul>
    </li>
   </ul>
@@ -131,7 +131,7 @@
   sc_addr: "1_645",
   is_authenticated: false,
   current_lang: "0_143",
-  current_ext_lang: "0_156"
+  default_ext_lang: "0_156"
  }
 }
 </pre>
