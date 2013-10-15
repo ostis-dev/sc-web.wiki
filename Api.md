@@ -193,7 +193,7 @@
 
  <tr valign="top">
   <td><b>api/cmd/do</b></td>
-  <td>GET</td>
+  <td>POST</td>
   <td>Инициирование команды пользовательского интерфейса</td>
   <td>
    <ul>
@@ -215,7 +215,7 @@
 
  <tr valign="top">
   <td><b>api/question/answer/translate</b></td>
-  <td>GET</td>
+  <td>POST</td>
   <td>Получить результат трансляции ответа на вопрос, в указанном формате представления данных</td>
   <td>
    <ul>
