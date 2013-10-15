@@ -13,7 +13,7 @@
  </tr>
 
  <tr valign="top">
-  <td><b>api/idtf</b></td>
+  <td><b>api/idtf/resolve</b></td>
   <td>GET</td>
   <td>Получение идентификаторов объектов. С использованием текущего режима диалога.</td>
   <td>
