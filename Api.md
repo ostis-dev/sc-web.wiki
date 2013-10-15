@@ -187,4 +187,16 @@
   </td>
  </tr>
 
+ <tr valign="top">
+  <td><b>api/doCommand</b></td>
+  <td>GET</td>
+  <td>Инициирование команды пользовательского интерфейса</td>
+  <td>
+
+  </td>
+
+  <td>
+  </td>
+ </tr>
+
 </table>
