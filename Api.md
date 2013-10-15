@@ -165,7 +165,7 @@
   </td>
  </tr>
 
- <tr>
+ <tr valign="top">
   <td><b>api/linkFormat</b></td>
   <td>GET</td>
   <td>Получение формата для указанных sc-ссылок</td>
