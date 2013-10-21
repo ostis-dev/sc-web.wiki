@@ -140,7 +140,7 @@
  </tr>
 
  <tr valign="top">
-  <td><b>api/scAddrs</b></td>
+  <td><b>api/addr/resolve</b></td>
   <td>GET</td>
   <td>Получение sc-адресов элементов по их системным идентификаторам</td>
   <td>
