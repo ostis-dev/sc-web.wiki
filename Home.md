@@ -45,8 +45,11 @@
     git clone https://github.com/deniskoronchik/sc-web.git sc-web
     cd sc-web
 
-Уустановка зависимостей:
+Установка зависимостей:
 
     scripts/install_deps.sh
 
+Необходимо создать локальные настройки приложения:
+
+    cp sc_web/sc_web/settings_local.py.tmpl sc_web/sc_web/settings_local.py
 
