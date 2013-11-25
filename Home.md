@@ -38,7 +38,7 @@
     cd ~/develop
     git clone https://github.com/deniskoronchik/ims.ostis.kb.git ims.ostis.kb
 
-**Серверная часть**
+**sc-web**
 
 Ссылка на проект: [https://github.com/deniskoronchik/sc-web](https://github.com/deniskoronchik/sc-web)
 
