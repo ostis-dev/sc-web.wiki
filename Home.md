@@ -37,8 +37,16 @@
 
     cd ~/develop
     git clone https://github.com/deniskoronchik/ims.ostis.kb.git ims.ostis.kb
-    cd ims.ostis.kb
 
+**Серверная часть**
 
+Ссылка на проект: [https://github.com/deniskoronchik/sc-web](https://github.com/deniskoronchik/sc-web)
+
+    git clone https://github.com/deniskoronchik/sc-web.git sc-web
+    cd sc-web
+
+Уустановка зависимостей:
+
+    scripts/install_deps.sh
 
 
