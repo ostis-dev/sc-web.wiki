@@ -14,5 +14,5 @@
 Для работы системы для начало необходимо установить программную реализацию sc-памяти и инструментальных средств для работы с ней.
 
 **sc-machine**
-
+Ссылка на проект: [https://github.com/deniskoronchik/sc-machine](https://github.com/deniskoronchik/sc-machine)
     
