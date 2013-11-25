@@ -80,7 +80,7 @@
 
 После запуска скрипта, БЗ должна собираться.
 
-Чтобы успростить запуск sctp сервера создадим файл настроек _ostis/sctp.ini_:
+Чтобы успростить запуск sctp сервера создадим файл настроек _ostis/sc-web.ini_:
 
     [Network]
     Port = 55770
@@ -97,7 +97,17 @@
     max_loaded_segments = 10
     save_period = 30
 
-    
+Все готово к запуску. Для удобства создадим еще два скрипта _ostis/run_sctp.sh_:
 
-    
+    export LD_LIBRARY_PATH=~/ostis/sc-machine/bin
+    sc-machine/bin/sctp_server sc-web.ini
+
+_ostis/run_scweb.sh_:
+
+    python sc-web/sc_web/manage.py runserver
+
+Теперь можно все запускать:
+
+   ./run_sctp.sh
+   ./run_scweb.sh
     
