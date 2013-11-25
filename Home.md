@@ -108,6 +108,6 @@ _ostis/run_scweb.sh_:
 
 Теперь можно все запускать:
 
-   ./run_sctp.sh
-   ./run_scweb.sh
+    ./run_sctp.sh
+    ./run_scweb.sh
     
