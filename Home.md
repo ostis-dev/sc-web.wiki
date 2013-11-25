@@ -19,15 +19,15 @@
 Ссылка на проект: [https://github.com/deniskoronchik/sc-machine](https://github.com/deniskoronchik/sc-machine)
 
     git clone https://github.com/deniskoronchik/sc-machine.git sc-machine
-    cd sc-machine
+    cd sc-machine/scripts
 
 Установку необходимых зависимостей можно произвести с использованием скрипта:
 
-    scripts/install_deps_ubuntu.sh
+    install_deps_ubuntu.sh
     
 После этого можно собирать необходимые приложения. Для этой цели имеется скрипт:
 
-    scripts/make_all.sh
+    make_all.sh
 
 В папке bin, появятся собранные приложения и библиотеки.
 
@@ -47,7 +47,9 @@
 
 Установка зависимостей:
 
-    scripts/install_deps.sh
+    cd scripts
+    install_deps.sh
+    cd ..
 
 Необходимо создать локальные настройки приложения:
 
