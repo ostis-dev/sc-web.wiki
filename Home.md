@@ -53,3 +53,15 @@
 
     cp sc_web/sc_web/settings_local.py.tmpl sc_web/sc_web/settings_local.py
 
+В созданном файле изменяем настройки:
+
+    'USER': 'login',
+    'PASSWORD': 'password'
+
+на те, которые были исопльзованы при установке mysql.
+
+Создаем БД mysql:
+
+    mysql -u root -p
+    create database sc_web;
+
