@@ -78,5 +78,26 @@
     export LD_LIBRARY_PATH=~/ostis/sc-machine/bin
     ~/ostis/sc-machine/bin/builder -f -c -i ~/ostis/ims.ostis.kb -o ~/ostis/repo
 
+После запуска скрипта, БЗ должна собираться.
+
+Чтобы успростить запуск sctp сервера создадим файл настроек _ostis/sctp.ini_:
+
+    [Network]
+    Port = 55770
+    [Repo]
+    Path = ~/ostis/repo
+    [Extensions]
+    Directory = ~/ostis/sc-machine/bin/extensions
+    [Stat]
+    UpdatePeriod = 1800
+    Path = /tmp/sctp_stat
+    
+    ##### sc-memory
+    [memory]
+    max_loaded_segments = 10
+    save_period = 30
+
+    
+
     
     
