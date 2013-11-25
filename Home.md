@@ -110,4 +110,8 @@ _ostis/run_scweb.sh_:
 
     ./run_sctp.sh
     ./run_scweb.sh
+
+После запуска sctp-сервера и приложения sc_web. В браузере вводим адрес:
+
+    localhost:8000
     
