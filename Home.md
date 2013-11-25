@@ -20,5 +20,8 @@
 
     git clone https://github.com/deniskoronchik/sc-machine.git sc-machine
     cd sc-machine
+
+Установку необходимых зависимостей можно произвести с использованием скрипта:
+
     scripts/install_deps_ubuntu.sh
     
