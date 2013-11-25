@@ -19,4 +19,5 @@
 Ссылка на проект: [https://github.com/deniskoronchik/sc-machine](https://github.com/deniskoronchik/sc-machine)
 
     git clone https://github.com/deniskoronchik/sc-machine.git sc-machine
+    cd sc-machine
     
