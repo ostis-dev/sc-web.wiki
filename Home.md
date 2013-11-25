@@ -20,4 +20,5 @@
 
     git clone https://github.com/deniskoronchik/sc-machine.git sc-machine
     cd sc-machine
+    scripts/install_deps_ubuntu.sh
     
