@@ -28,3 +28,17 @@
 После этого можно собирать необходимые приложения. Для этой цели имеется скрипт:
 
     scripts/make_all.sh
+
+В папке bin, появятся собранные приложения и библиотеки.
+
+**Исходные тексты базы знаний**
+
+Ссылка на проект: [https://github.com/deniskoronchik/ims.ostis.kb](https://github.com/deniskoronchik/ims.ostis.kb)
+
+    cd ~/develop
+    git clone https://github.com/deniskoronchik/ims.ostis.kb.git ims.ostis.kb
+    cd ims.ostis.kb
+
+
+
+
