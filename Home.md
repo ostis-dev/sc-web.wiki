@@ -25,3 +25,6 @@
 
     scripts/install_deps_ubuntu.sh
     
+После этого можно собирать необходимые приложения. Для этой цели имеется скрипт:
+
+    scripts/make_all.sh
