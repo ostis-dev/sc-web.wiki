@@ -69,5 +69,5 @@
 
 Подготовка проекта к запуску:
 
-   cd scripts
-   ./prepare.sh
+    cd scripts
+    ./prepare.sh
