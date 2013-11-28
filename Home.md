@@ -60,7 +60,17 @@
     'USER': 'login',
     'PASSWORD': 'password'
 
-на те, которые были исопльзованы при установке mysql.
+на те, которые были использованы при установке mysql.
+
+В локальных настройках удаляем строки:
+
+    if TESTS_RUNNING:
+        SOUTH_TESTS_MIGRATE = False
+        DATABASES = {
+            'default': {
+                'ENGINE': 'django.db.backends.sqlite3',
+            }
+        }
 
 Создаем БД mysql:
 
