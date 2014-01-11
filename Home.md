@@ -75,7 +75,7 @@
 Создаем БД mysql:
 
     mysql -u root -p
-    create database sc_web;
+    create database SC_WEB;
 
 Подготовка проекта к запуску:
 
