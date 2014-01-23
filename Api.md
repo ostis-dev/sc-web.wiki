@@ -291,4 +291,18 @@ format=0_786
   </td>
  </tr>
 
+ <tr valign="top">
+  <td><b>api/idtf/find</b></td>
+  <td>GET</td>
+  <td>Поиск идентификаторов, которые содержат подстроку</td>
+  <td>
+   <ul>
+    <li><b>substr</b> - искомая подстрока</li>
+   </ul>
+  </td>
+
+  <td>
+   -
+  </td>
+ </tr>
 </table>
