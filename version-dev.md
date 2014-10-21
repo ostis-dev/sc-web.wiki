@@ -57,7 +57,7 @@
 Подготовка проекта к запуску:
 
     cd scripts
-    ./prepare.sh
+    ./prepare_js.sh
     python build_components.py -i -a
     cd ..
 
