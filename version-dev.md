@@ -41,39 +41,18 @@
 
     git clone https://github.com/deniskoronchik/sc-web.git sc-web
     cd sc-web
-    git checkout v0.1.0
+    git checkout dev
 
 Установка зависимостей:
 
     cd scripts
-    ./install_deps.sh
+    ./install_deps_ubuntu.sh
     cd ..
 
-Необходимо создать локальные настройки приложения:
+Необходимо создать локальные настройки приложения в файл server/server.conf добавить:
 
-    cp sc_web/sc_web/settings_local.py.tmpl sc_web/sc_web/settings_local.py
-
-В созданном файле изменяем настройки:
-
-    'USER': 'login',
-    'PASSWORD': 'password'
-
-на те, которые были использованы при установке mysql.
-
-В локальных настройках удаляем строки:
-
-    if TESTS_RUNNING:
-        SOUTH_TESTS_MIGRATE = False
-        DATABASES = {
-            'default': {
-                'ENGINE': 'django.db.backends.sqlite3',
-            }
-        }
-
-Создаем БД mysql:
-
-    mysql -u root -p
-    create database sc_web;
+    static_path = "../client/static"
+    templates_path = "../client/templates"
 
 Подготовка проекта к запуску:
 
@@ -84,7 +63,7 @@
 Осталось собрать базу знаний из исходников и запустить сервер. Для начала создадим скрипт сборки базы знаний из исходников. Собранную БЗ будем хранить в _ostis/repo_. Чтобы было удобно исопльзовать сборщик БЗ создадим скрипт для его запуска ostis/build_kb.sh:
 
     export LD_LIBRARY_PATH=~/ostis/sc-machine/bin
-    ~/ostis/sc-machine/bin/sc-builder -f -c -i ~/ostis/ims.ostis.kb -o ~/ostis/repo
+    ~/ostis/sc-machine/bin/sc-builder -f -c -i ~/ostis/ims.ostis.kb -o ~/ostis/repo -e ~/ostis/sc-machine/extensions
 
 После запуска скрипта, БЗ должна собираться.
 
@@ -111,8 +90,8 @@
     sc-machine/bin/sctp-server sc-web.ini
 
 ostis/run_scweb.sh:
-
-    python sc-web/sc_web/manage.py runserver
+    cd sc-web/server
+    python app.py
 
 Теперь можно все запускать:
 
