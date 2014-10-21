@@ -64,7 +64,7 @@
 Осталось собрать базу знаний из исходников и запустить сервер. Для начала создадим скрипт сборки базы знаний из исходников. Собранную БЗ будем хранить в _ostis/repo_. Чтобы было удобно исопльзовать сборщик БЗ создадим скрипт для его запуска ostis/build_kb.sh:
 
     export LD_LIBRARY_PATH=~/ostis/sc-machine/bin
-    ~/ostis/sc-machine/bin/sc-builder -f -c -i ~/ostis/ims.ostis.kb -o ~/ostis/repo -e ~/ostis/sc-machine/extensions
+    ~/ostis/sc-machine/bin/sc-builder -f -c -i ~/ostis/ims.ostis.kb -o ~/ostis/repo -e ~/ostis/sc-machine/bin/extensions
 
 После запуска скрипта, БЗ должна собираться.
 
