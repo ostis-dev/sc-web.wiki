@@ -579,26 +579,16 @@ format=0_786
 </pre>
 где, 
 
-time - время, ближайшее к запрошеному "from",
-
-nodeCount - количество всех узлов,
-
-arcCount - количество всех дуг,
-
-linksCount - количество всех ссылок,
-
-liveNodeCount - количество существующих узлов,
-
-liveArcCount - количество существующих дуг,
-
-liveLinksCount - количество существующих ссылок,
-
-emptyCount - число пустых элементов,
-
-connectionsCount - число соеденений,
-
-commandsCount - число комманд,
-
+time - время, ближайшее к запрошеному "from",   
+nodeCount - количество всех узлов,   
+arcCount - количество всех дуг,   
+linksCount - количество всех ссылок,   
+liveNodeCount - количество существующих узлов,   
+liveArcCount - количество существующих дуг,   
+liveLinksCount - количество существующих ссылок,   
+emptyCount - число пустых элементов,   
+connectionsCount - число соеденений,   
+commandsCount - число комманд,   
 commandErrorsCount - число командных ошибок
 
 Пример Json ответа
