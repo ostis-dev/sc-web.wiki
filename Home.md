@@ -9,3 +9,6 @@
 [Версия 0.1.0](wiki/version 0.1.0)
 
 [Разработка](wiki/version dev)
+
+### Работа с git
+[Git workflow](wiki/git_workflow)
