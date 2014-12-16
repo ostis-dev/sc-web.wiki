@@ -41,7 +41,7 @@
 
     git clone https://github.com/deniskoronchik/sc-web.git sc-web
     cd sc-web
-    git checkout dev
+    git checkout master
 
 Установка зависимостей:
 
