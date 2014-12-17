@@ -91,6 +91,7 @@
     sc-machine/bin/sctp-server sc-web.ini
 
 ostis/run_scweb.sh:
+
     cd sc-web/server
     python app.py
 
