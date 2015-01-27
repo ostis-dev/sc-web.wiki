@@ -90,3 +90,10 @@
  </tr>
 
 </table>
+
+Пример:
+<pre>
+idtf_serach_limit = 50
+host = "ims.ostis.net"
+super_emails = ["test@gmail.com"]
+</pre>
