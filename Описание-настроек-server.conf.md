@@ -1,5 +1,5 @@
 В файле server.conf описываются настройки серверной части приложения. Он должен быть создан по пути
- server/server.conf.
+ <b>server/server.conf</b>.
 
 <table>
  <tr>
