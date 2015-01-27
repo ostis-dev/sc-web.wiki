@@ -49,7 +49,7 @@
     ./install_deps_ubuntu.sh
     cd ..
 
-Необходимо создать локальные настройки приложения в файл server/server.conf добавить:
+Необходимо создать локальные [настройки приложения](wiki/Описание настроек server.conf) в файл server/server.conf добавить:
 
     static_path = "../client/static"
     templates_path = "../client/templates"
