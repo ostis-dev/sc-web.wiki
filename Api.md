@@ -10,7 +10,7 @@
   <th>Тип запроса</th>
  </tr>
  <tr>
-  <td>api/idtf/resolve</td>
+  <td>api/idtf/resolve/</td>
   <td>api.IdtfResolve</td>
   <td>POST</td>
  </tr>
