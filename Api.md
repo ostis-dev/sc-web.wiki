@@ -12,7 +12,7 @@
  <tr>
   <td>api/idtf/resolve</td>
   <td>api.IdtfResolve</td>
-  <td>GET</td>
+  <td>POST</td>
  </tr>
 </table>
 
