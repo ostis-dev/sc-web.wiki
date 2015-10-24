@@ -202,18 +202,9 @@
 
 <pre>
   [
-   {
-    id: "0_732",
-    cmd_type: "cmd_atom"
-   },
-   {
-    id: "0_702",
-    cmd_type: "cmd_atom"
-   },
-   {
-    id: "0_731",
-    cmd_type: "cmd_atom"
-   }
+   "0_732",
+   "0_702",
+   "0_731"
   ]
 </pre>
 
