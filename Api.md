@@ -165,7 +165,7 @@
 
 <hr/>
 
-<b>api/init</b>
+<b>api/context/</b>
 
 <table>
  <tr>
