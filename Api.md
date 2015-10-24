@@ -45,6 +45,8 @@
 
 <hr/>
 
+<b>api/init</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -163,6 +165,8 @@
 
 <hr/>
 
+<b>api/addr/resolve</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -208,6 +212,8 @@
 
 <hr/>
 
+<b>api/link/format</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -250,6 +256,8 @@
 
 <hr/>
 
+<b>api/link/content</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -280,9 +288,11 @@ addr=0_8736
 
 **Результат**
 
-Возвращвет содержимое указанной sc-ссылки, если оно найдено. Иначе ошибка 404. Возвращаемое значение имеет корректный mime type
+Возвращает содержимое указанной sc-ссылки, если оно найдено. Иначе ошибка 404. Возвращаемое значение имеет корректный mime type
 
 <hr/>
+
+<b>api/cmd/do</b>
 
 <table>
  <tr>
@@ -361,6 +371,8 @@ format=0_786
 
 <hr/>
 
+<b>api/languages</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -422,6 +434,8 @@ format=0_786
 
 <hr/>
 
+<b>api/idtf/find</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -460,6 +474,8 @@ format=0_786
 </pre>
 
 <hr/>
+
+<b>api/info/tooltip</b>
 
 <table>
  <tr>
@@ -502,6 +518,8 @@ format=0_786
 
 <hr/>
 
+<b>api/user</b>
+
 <table>
  <tr>
   <th>Адрес</th>
@@ -539,6 +557,8 @@ format=0_786
 </pre>
 
 <hr/>
+
+<b>/stat/data</b>
 
 <table>
  <tr>
